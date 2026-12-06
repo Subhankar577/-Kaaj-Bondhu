@@ -1,0 +1,9 @@
+/* KaajBondhu - Dashboard extras */
+.dash-welcome{display:flex;gap:16px;align-items:center;flex-wrap:wrap;background:linear-gradient(135deg,var(--green-dark),var(--green));color:#fff;border-radius:var(--radius);padding:22px;margin-bottom:20px}
+.dash-welcome img{width:72px;height:72px;border-radius:50%;object-fit:cover;border:3px solid rgba(255,255,255,.4);background:#fff}
+.dash-welcome .btn{background:#fff;color:var(--green-dark)}
+.today-avail{border-left:6px solid var(--success)}
+.today-avail.partial{border-left-color:var(--warn)}
+.today-avail.none{border-left-color:var(--muted)}
+.quick-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.inline-form{display:inline}

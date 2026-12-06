@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" role="img" aria-label="KaajBondhu local problem solving and worker connection illustration">
+  <rect width="520" height="360" rx="22" fill="#104C3E"/>
+  <rect x="24" y="24" width="472" height="312" rx="16" fill="#176B55" stroke="#ffffff" stroke-opacity="0.18"/>
+  <rect x="48" y="52" width="250" height="110" rx="14" fill="#FFFFFF"/>
+  <circle cx="82" cy="86" r="16" fill="#E9F5EF"/>
+  <text x="82" y="92" font-size="16" text-anchor="middle" fill="#176B55" font-family="sans-serif" font-weight="bold">AI</text>
+  <rect x="110" y="72" width="164" height="12" rx="6" fill="#172B26"/>
+  <rect x="110" y="92" width="136" height="10" rx="5" fill="#64748B"/>
+  <rect x="64" y="122" width="142" height="26" rx="8" fill="#F5A623"/>
+  <text x="135" y="139" font-size="11" text-anchor="middle" fill="#172B26" font-family="sans-serif" font-weight="bold">Safe Step-by-Step Guide</text>
+
+  <rect x="210" y="186" width="262" height="122" rx="14" fill="#FFFFFF"/>
+  <circle cx="252" cy="234" r="24" fill="#E9F5EF"/>
+  <circle cx="252" cy="226" r="9" fill="#176B55"/>
+  <path d="M235 250c4-10 11-15 17-15s13 5 17 15" fill="#176B55"/>
+  <rect x="288" y="212" width="156" height="13" rx="6" fill="#172B26"/>
+  <rect x="288" y="232" width="120" height="10" rx="5" fill="#176B55"/>
+  <rect x="288" y="250" width="96" height="10" rx="5" fill="#16A34A"/>
+  <rect x="288" y="272" width="156" height="24" rx="7" fill="#176B55"/>
+  <text x="366" y="288" font-size="11" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-weight="bold">Available Today · Connect</text>
+
+  <circle cx="420" cy="98" r="38" fill="#F5A623" fill-opacity="0.22"/>
+  <circle cx="420" cy="98" r="24" fill="#F5A623"/>
+  <path d="M411 98l6 6 13-13" stroke="#172B26" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
